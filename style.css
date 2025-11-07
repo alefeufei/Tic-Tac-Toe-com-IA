@@ -1,0 +1,90 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000000; /* Fundo preto */
+    color: #FFFFFF; /* Texto padrão branco para contraste */
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: #808080; /* Retângulos cinza */
+    border: 2px solid #A9A9A9; /* Borda um pouco mais clara para destaque */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3em;
+    font-weight: bold;
+    color: #FFFFFF; /* X e O em branco */
+    cursor: pointer;
+    user-select: none; /* Impede a seleção de texto dentro da célula */
+    border-radius: 8px; /* Adicione esta linha para cantos arredondados */
+}
+
+.cell:hover {
+    background-color: #606060; /* Cinza um pouco mais escuro no hover */
+}
+
+.status {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    min-height: 1.5em; /* Para evitar que o layout pule quando o texto muda */
+}
+
+.reset-button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #000000; /* Texto do botão preto */
+    background-color: #FFFFFF; /* Fundo do botão branco */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.reset-button:hover {
+    background-color: #DDDDDD; /* Cor de hover para o botão */
+}
+
+.game-mode {
+    margin-bottom: 20px;
+}
+
+.game-mode label {
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+.game-mode select {
+    padding: 8px 15px;
+    font-size: 1em;
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 2px solid #808080;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.game-mode select:hover {
+    border-color: #A9A9A9;
+}
